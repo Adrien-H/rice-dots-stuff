@@ -92,6 +92,8 @@ set smartindent
 autocmd FileType c,h setlocal shiftwidth=4 tabstop=4 noexpandtab
 " C++
 autocmd FileType cpp,hpp setlocal shiftwidth=4 tabstop=4 noexpandtab
+" Odin
+autocmd Filetype odin setlocal shiftwidth=4 tabstop=4 noexpandtab
 " PHP
 autocmd FileType php setlocal shiftwidth=4 softtabstop=4 expandtab
 " Elixir
